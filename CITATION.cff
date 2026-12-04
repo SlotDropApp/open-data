@@ -1,13 +1,22 @@
 cff-version: 1.2.0
 message: "If you use this data, please cite it as below."
 type: dataset
-title: "SlotDrop open data: expected value of every blackjack hand and move"
-abstract: "Expected value of hit, stand, double and split for all 340 blackjack player hand and dealer upcard combinations, with the best move, the second-best move and the cost of the mistake."
+title: "SlotDrop open data: blackjack expected values and slot RTP"
+abstract: "Expected value of hit, stand, double and split for all 340 blackjack player hand and dealer upcard combinations, with the best move, the second-best move and the cost of the mistake. Since 2026-12-04 the repository also holds the published RTP of 1,770 online slots from seven studios, with every RTP version each game ships in."
 authors:
+  - given-names: "Brandon"
+    family-names: "Curti"
+    affiliation: "SlotDrop"
+    orcid: "https://orcid.org/0009-0008-8923-6197"
   - name: "SlotDrop"
     website: "https://slotdropapp.com"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24645901"
+    description: "Zenodo archive of the blackjack data"
 license: CC-BY-4.0
 url: "https://slotdropapp.com/blackjack-charts.html"
+repository: "https://github.com/SlotDropApp/open-data"
 date-released: "2026-11-10"
 keywords:
   - blackjack
@@ -15,3 +24,5 @@ keywords:
   - basic strategy
   - probability
   - gambling
+  - slot machines
+  - RTP
