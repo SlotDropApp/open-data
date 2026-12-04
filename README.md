@@ -1,4 +1,4 @@
-# SlotDrop open data: blackjack expected values
+# SlotDrop open data: blackjack expected values and slot RTP
 
 The expected value of every move for every blackjack hand against every dealer upcard, free to reuse with attribution (CC BY 4.0).
 
@@ -56,3 +56,16 @@ Found a wrong number? Open an issue with the hand and the source you compared it
 ## About
 
 SlotDrop (https://slotdropapp.com) is an independent site about the maths of casino games. It is funded by casino affiliate commission, which is disclosed on the site.
+
+
+## Slot RTP data (added 2026-12-04)
+
+The published RTP of 1,770 online slots from seven studios (Pragmatic Play, Red Tiger, BGaming, NetEnt, Nolimit City, Big Time Gaming and Hacksaw Gaming), taken from each studio's own game pages. This is a snapshot of 2026-12-04; the live version is rebuilt every morning at [slotdropapp.com/slot-rtp-data.html](https://slotdropapp.com/slot-rtp-data.html).
+
+| File | Rows | What it is |
+|---|---|---|
+| `data/slotdrop-slot-rtp.csv` | 1,770 | One row per slot: studio, RTP, house edge, average cost of 100 spins at $1, volatility, max win, release date and RTP versions |
+| `data/slotdrop-slot-rtp.json` | 1,770 | The same data as JSON |
+| `data/slotdrop-rtp-versions.csv` | 1,982 | Every RTP version of the 674 slots offered in several versions, with the cost of 100 spins at $1 for each |
+
+Same licence: CC BY 4.0. Credit: SlotDrop slot RTP dataset (slotdropapp.com/slot-rtp-data.html).
