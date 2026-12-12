@@ -1,0 +1,14 @@
+{
+ "train_spins": 1000000,
+ "test_spins": 100000,
+ "history_used": 20,
+ "seed": 20261212,
+ "nn_number_hit_rate": 0.02727,
+ "rf_number_hit_rate": 0.02721,
+ "nn_redblack_hit_rate": 0.48776,
+ "chance_number": 0.02702702702702703,
+ "chance_redblack": 0.4864864864864865,
+ "nn_straight_up_return_per_unit": -0.01828,
+ "house_edge_expected": -0.02702702702702703,
+ "seconds": 86
+}
